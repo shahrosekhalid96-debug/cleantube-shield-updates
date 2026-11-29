@@ -1,9 +1,9 @@
 {
- "version": 1795340575,
- "created": "2026-11-22T09:42:55Z",
- "size": 3158764,
- "sha256": "00a56b6802da0494cd711a5e2d2560a2f45c03278d1b1c3e75ac0038d55d85c8",
- "sig": "8njF19+nFg3lUHTbbNAtegbxL1TM1sub7Ke4CEeUdf2KWrEdKQzBrajWPem12mVAz4AhZcBxjQJf/BtZoth2Sg==",
- "threats": 441971,
- "adhosts": 40933
+ "version": 1795947502,
+ "created": "2026-11-29T10:18:22Z",
+ "size": 3513200,
+ "sha256": "50641078e6f2eafb7c869d5bfc16ccd28681c166e721a59555469c177e009caf",
+ "sig": "O9K9fKZTnW0LDkSenBFyHGkQxbndZqv2aVH3PI0fo6BlDTInCvEd0V8uwvHaeTzqajR1JGROykEaEnYRA5nLfA==",
+ "threats": 432045,
+ "adhosts": 43599
 }
